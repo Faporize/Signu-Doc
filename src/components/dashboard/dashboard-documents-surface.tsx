@@ -181,7 +181,7 @@ export function DashboardDocumentsPanel({
       <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
         <div
           aria-label="Filter documents"
-          className="segmented max-w-full flex-nowrap self-start overflow-x-auto whitespace-nowrap [scrollbar-width:none]"
+          className="segmented w-full max-w-full flex-nowrap gap-0 self-start overflow-x-auto whitespace-nowrap [scrollbar-width:none] sm:w-auto sm:gap-0.5"
           role="group"
         >
           {filterOptions.map((filter) => {
@@ -190,7 +190,7 @@ export function DashboardDocumentsPanel({
             if (!interactive) {
               return (
                 <span
-                  className="segmented-item"
+                  className="segmented-item flex-1 px-2 sm:flex-none sm:px-3.5"
                   data-active={isActive}
                   key={filter}
                 >
@@ -202,7 +202,7 @@ export function DashboardDocumentsPanel({
             return (
               <button
                 aria-pressed={isActive}
-                className="segmented-item"
+                className="segmented-item flex-1 px-2 sm:flex-none sm:px-3.5"
                 key={filter}
                 onClick={() => onFilterChange?.(filter)}
                 type="button"
